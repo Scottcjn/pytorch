@@ -345,7 +345,7 @@ different on Windows compared to Unix.
   starts a separate server process first, and all new worker processes are then spawned by that server,
   providing safer isolation than {func}`fork` (especially with threads)
   while avoiding some of the overhead of pure {func}`spawn`.
-- On Windows and MacOS, {func}`spawn` is the default {py:mod}`multiprocessing` start method.
+- On Windows and macOS, {func}`spawn` is the default {py:mod}`multiprocessing` start method.
   Using {func}`spawn`, another interpreter is launched which runs your main script,
   followed by the internal worker function that receives the {attr}`dataset`,
   {attr}`collate_fn` and other arguments through {py:mod}`pickle` serialization.
